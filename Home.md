@@ -13,5 +13,5 @@
 - Python 3.7 이상
 - Windows, macOS, Linux 모두 가능
 
-## 라이브러리 설치
+### 라이브러리 설치
 
