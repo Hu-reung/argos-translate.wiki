@@ -14,3 +14,5 @@
 
 ### 라이브러리 설치
 
++) 번역 Package 링크
+https://www.argosopentech.com/argospm/index/
