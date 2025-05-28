@@ -21,3 +21,6 @@ https://www.argosopentech.com/argospm/index/
 
 ### 번역 확인!
 test.py 실행 시 번역 결과를 터미널 및 txt 파일로 확인 가능
+
+### GUI 실행 모습
+![image](https://github.com/user-attachments/assets/43e60b79-1872-49ba-b25a-d52b0a4b15d0)
