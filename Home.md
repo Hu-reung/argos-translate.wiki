@@ -18,8 +18,7 @@ download-model.py 실행 -> 관련 라이브러리 설치
 +) 번역 Package 링크
 https://www.argosopentech.com/argospm/index/
 
-
-### 번역 확인!
+### 번역 확인
 test.py 실행 시 번역 결과를 터미널 및 txt 파일로 확인 가능
 
 ### GUI 실행 모습
